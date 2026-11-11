@@ -1,0 +1,3 @@
+**Luna Agent Foundry** · An open-source Claude Code plugin by Hoddz Trends LLC
+
+[Wiki Home](https://github.com/Hoddz-Trends-LLC/luna-agent-foundry/wiki) · [Repository](https://github.com/Hoddz-Trends-LLC/luna-agent-foundry) · [Agent Catalog](https://github.com/Hoddz-Trends-LLC/luna-agent-foundry/blob/main/CATALOG.md) · [Report an Issue](https://github.com/Hoddz-Trends-LLC/luna-agent-foundry/issues) · [MIT License](https://github.com/Hoddz-Trends-LLC/luna-agent-foundry/blob/main/LICENSE)
